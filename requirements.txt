@@ -1,0 +1,8 @@
+numpy
+pandas
+setuptools
+pandas
+psycopg2
+scikit-learn
+imbalanced-learn
+redis
