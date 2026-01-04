@@ -10,3 +10,4 @@ flask
 alibi-detect>=0.11.0,<0.12.0
 matplotlib>=3.7.0,<4.0.0
 python-dotenv
+prometheus_client

@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'flask_app'
+    static_configs:
+      - targets: ['host.docker.internal:5000']
+
+
+# scrape_configs:
+#   - job_name: 'flask_app'
+#     static_configs:
+#       - targets: ['localhost:8000']  # Your Flask metrics endpoint
+    
+#   - job_name: 'prometheus'
+#     static_configs:
+#       - targets: ['localhost:9090']
